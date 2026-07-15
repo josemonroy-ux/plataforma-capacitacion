@@ -1,0 +1,29 @@
+# ===========================
+# Backend - Python / FastAPI
+# ===========================
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+.env.*
+
+# Migraciones de alembic (opcionales, descomenta si no quieres versionar)
+# alembic/versions/
+
+# ===========================
+# Frontend - Node / Vite
+# ===========================
+node_modules/
+dist/
+
+# ===========================
+# General
+# ===========================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
